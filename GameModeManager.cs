@@ -47,7 +47,6 @@ public class GameModeManager : MonoBehaviour
         roomCode = string.IsNullOrWhiteSpace(matchRoomCode) ? "APEX300" : matchRoomCode.Trim().ToUpper();
         isConnectedToMatch = true;
 
-        // Placeholder roster hook: wire to Photon Fusion / Netcode for GameObjects for live online sync
         standings.Clear();
         standings.Add(new RacerStanding { racerName = "You", isLocalPlayer = true });
         standings.Add(new RacerStanding { racerName = "Rival_01", isLocalPlayer = false });
