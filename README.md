@@ -1,17 +1,18 @@
-# Apex 300: Real Highway
+# Apex 300: Real Highway (Unity C# Starter Pack)
 
-Realistic 3D car racing game starter repository for Unity (URP) and Android (Google Play Store).
+Final script and GitHub workflow bundle supporting both **Single Player** and **Multiplayer** hooks, 5-minute dynamic difficulty, 10 realistic locations, 24 custom-named coin cars, 1-click cockpit camera toggle, boost/NOS, and car audio hooks.
 
-## Features Planned
-- 5-minute endurance race with 5 progressive difficulty phases
-- 10 realistic locations (grip, fog/weather, traffic, coin multiplier)
-- 24 custom-named coin-unlockable cars (no trademarked real brand names)
-- 1-click Chase / Cockpit camera toggle and Boost/NOS
-- Single Player & Multiplayer match hooks (`GameModeManager.cs`)
-- Dynamic car audio hooks (`CarAudioController.cs`)
-- Google AdMob integration hooks (`AdMobManager.cs`)
+## Included Files
+- `Assets/Scripts/RealisticRaceController.cs`
+- `Assets/Scripts/AllLocationsManager.cs`
+- `Assets/Scripts/CustomCoinGarage.cs`
+- `Assets/Scripts/RoadCoinPickup.cs`
+- `Assets/Scripts/CarAudioController.cs`
+- `Assets/Scripts/AdMobManager.cs`
+- `Assets/Scripts/GameModeManager.cs` (Single Player & Multiplayer match state + standings)
+- `.github/workflows/build-android.yml`
 
-## Notes
-- 3D car/road models, PBR textures, and audio clips must be imported separately in Unity.
-- Replace AdMob test IDs before releasing on Google Play Store.
-- Configure Unity license secrets in GitHub Actions before running Android builds.
+## Important Note About 3D Assets & Live Multiplayer
+- This archive contains **C# scripts, audio hooks, and CI config**—not 3D `.fbx` car models, road meshes, or baked lighting scenes. Import realistic PBR car/track assets in Unity URP before building for Google Play Store.
+- `GameModeManager.cs` provides the mode toggle, room code, and leaderboard structure; connect **Netcode for GameObjects** or **Photon Fusion** for real-time online multiplayer sync.
+- Replace Google AdMob test IDs in `AdMobManager.cs` with your live Ad Unit IDs before release.
