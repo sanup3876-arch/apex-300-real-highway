@@ -1,4 +1,0 @@
-- uses: game-ci/unity-builder@v4
-  with:
-    targetPlatform: Android
-    androidExportType: androidPackage   # was: apk
